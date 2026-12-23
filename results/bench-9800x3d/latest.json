@@ -2,17 +2,17 @@
   "schema_version": 1,
   "machine": {
     "system": "Linux",
-    "release": "7.0.0-48-generic",
+    "release": "7.0.0-56-generic",
     "arch": "x86_64",
     "cpu": "AMD Ryzen 7 9800X3D 8-Core Processor",
     "cores": 16
   },
   "settings": {
     "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.1\nLLVM version: 23.1.5",
-    "workspace_manifest_sha256": "5f0f181f7be02e37bf3c884a0b9e43831257b9a9ea209cf0f88a6369239f42d4",
+    "workspace_manifest_sha256": "515959cb2f3232259ef84665ded8d20c00fae0dbd370b3d877d80aa6d6b190a8",
     "package_manifest_sha256": "b4817fe136bc999c9cf4eb3c4da035d7883f58f91fec0dd096f6020677793d91",
     "cargo_config_sha256": "f25514dc8946cc776c1b158f7875520e509d91396b1cb73042e3ecf430b89bba",
-    "lock_sha256": "8949ef8cd914ca43a48fd196c4c2d8b834f83023193d2e7d97e8e3581f1dafb5",
+    "lock_sha256": "95d5dbca37f41193c4f2cfbca9d880877302b29b788f52966029fa3aa410d55c",
     "lines": 2000,
     "batch_size": 256,
     "threads": 4,
@@ -24,7 +24,7 @@
     "special_tokens": true,
     "train_vocab": 4000
   },
-  "revision": "4f144029cf465ca2e40d51cecdd51b70648d2ba0",
+  "revision": "99cd9af22cd2b144a1b14f4892f7e992601c5e72",
   "host_label": "bench-9800x3d",
   "probe_sha256": "80ce9f943515c3e383aee7fd106c9f7637b4218e1d9758d98a1f17413eb6df64",
   "dirty": false,
@@ -44,1466 +44,1466 @@
     "bert-base-uncased/load": {
       "samples": [
         {
-          "seconds": 0.006986546,
+          "seconds": 0.006793677,
           "vocab": 30522,
-          "peak_rss_bytes": 15486976
+          "peak_rss_bytes": 15364096
         },
         {
-          "seconds": 0.006995216,
+          "seconds": 0.006890987,
           "vocab": 30522,
-          "peak_rss_bytes": 15454208
+          "peak_rss_bytes": 15212544
         },
         {
-          "seconds": 0.006657714,
+          "seconds": 0.006768266,
           "vocab": 30522,
-          "peak_rss_bytes": 15474688
+          "peak_rss_bytes": 15278080
         },
         {
-          "seconds": 0.006841495,
+          "seconds": 0.006623915,
           "vocab": 30522,
-          "peak_rss_bytes": 15425536
+          "peak_rss_bytes": 15216640
         },
         {
-          "seconds": 0.006987496,
+          "seconds": 0.006660626,
           "vocab": 30522,
-          "peak_rss_bytes": 15466496
+          "peak_rss_bytes": 15368192
         }
       ]
     },
     "bert-base-uncased/repeated/encode_seq": {
       "samples": [
         {
-          "seconds": 0.045973037,
+          "seconds": 0.046186957,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 15519744
+          "peak_rss_bytes": 15527936
         },
         {
-          "seconds": 0.045886236,
-          "bytes": 331013,
-          "tokens": 79454,
-          "lines": 2000,
-          "peak_rss_bytes": 15618048
-        },
-        {
-          "seconds": 0.046159289,
+          "seconds": 0.046784512,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
           "peak_rss_bytes": 15675392
         },
         {
-          "seconds": 0.045651884,
+          "seconds": 0.046091966,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 15572992
+          "peak_rss_bytes": 15585280
         },
         {
-          "seconds": 0.045525572,
+          "seconds": 0.046332728,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 15503360
+          "peak_rss_bytes": 15695872
+        },
+        {
+          "seconds": 0.04612954699999999,
+          "bytes": 331013,
+          "tokens": 79454,
+          "lines": 2000,
+          "peak_rss_bytes": 15634432
         }
       ]
     },
     "bert-base-uncased/repeated/encode_batch": {
       "samples": [
         {
-          "seconds": 0.015365496,
+          "seconds": 0.015377308000000001,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 18137088
+          "peak_rss_bytes": 18407424
         },
         {
-          "seconds": 0.015288445,
+          "seconds": 0.015410038999999999,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 18317312
+          "peak_rss_bytes": 18419712
         },
         {
-          "seconds": 0.015865551000000002,
+          "seconds": 0.017237944999999998,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 18538496
+          "peak_rss_bytes": 18432000
         },
         {
-          "seconds": 0.015224085000000002,
-          "bytes": 331013,
-          "tokens": 79454,
-          "lines": 2000,
-          "peak_rss_bytes": 17989632
-        },
-        {
-          "seconds": 0.015236995,
-          "bytes": 331013,
-          "tokens": 79454,
-          "lines": 2000,
-          "peak_rss_bytes": 18259968
-        }
-      ]
-    },
-    "bert-base-uncased/repeated/decode_seq": {
-      "samples": [
-        {
-          "seconds": 0.02943673,
-          "bytes": 331013,
-          "tokens": 79454,
-          "lines": 2000,
-          "peak_rss_bytes": 18198528
-        },
-        {
-          "seconds": 0.029193338,
-          "bytes": 331013,
-          "tokens": 79454,
-          "lines": 2000,
-          "peak_rss_bytes": 18354176
-        },
-        {
-          "seconds": 0.029340249000000002,
-          "bytes": 331013,
-          "tokens": 79454,
-          "lines": 2000,
-          "peak_rss_bytes": 18223104
-        },
-        {
-          "seconds": 0.029293218,
-          "bytes": 331013,
-          "tokens": 79454,
-          "lines": 2000,
-          "peak_rss_bytes": 18108416
-        },
-        {
-          "seconds": 0.029389559,
-          "bytes": 331013,
-          "tokens": 79454,
-          "lines": 2000,
-          "peak_rss_bytes": 18366464
-        }
-      ]
-    },
-    "bert-base-uncased/repeated/decode_batch": {
-      "samples": [
-        {
-          "seconds": 0.008069456000000001,
+          "seconds": 0.015762232,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
           "peak_rss_bytes": 18247680
         },
         {
-          "seconds": 0.008497023,
+          "seconds": 0.015935813,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 18337792
+          "peak_rss_bytes": 18583552
+        }
+      ]
+    },
+    "bert-base-uncased/repeated/decode_seq": {
+      "samples": [
+        {
+          "seconds": 0.029487007000000003,
+          "bytes": 331013,
+          "tokens": 79454,
+          "lines": 2000,
+          "peak_rss_bytes": 18071552
         },
         {
-          "seconds": 0.008161195999999999,
+          "seconds": 0.029201954000000002,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 18354176
+          "peak_rss_bytes": 18268160
         },
         {
-          "seconds": 0.008607353000000002,
+          "seconds": 0.029125074,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 18595840
+          "peak_rss_bytes": 18620416
         },
         {
-          "seconds": 0.008407569,
+          "seconds": 0.029163625000000002,
           "bytes": 331013,
           "tokens": 79454,
           "lines": 2000,
-          "peak_rss_bytes": 18104320
+          "peak_rss_bytes": 18251776
+        },
+        {
+          "seconds": 0.029302976,
+          "bytes": 331013,
+          "tokens": 79454,
+          "lines": 2000,
+          "peak_rss_bytes": 18325504
+        }
+      ]
+    },
+    "bert-base-uncased/repeated/decode_batch": {
+      "samples": [
+        {
+          "seconds": 0.009710393,
+          "bytes": 331013,
+          "tokens": 79454,
+          "lines": 2000,
+          "peak_rss_bytes": 18448384
+        },
+        {
+          "seconds": 0.008026936,
+          "bytes": 331013,
+          "tokens": 79454,
+          "lines": 2000,
+          "peak_rss_bytes": 18448384
+        },
+        {
+          "seconds": 0.008840267,
+          "bytes": 331013,
+          "tokens": 79454,
+          "lines": 2000,
+          "peak_rss_bytes": 18227200
+        },
+        {
+          "seconds": 0.008002047,
+          "bytes": 331013,
+          "tokens": 79454,
+          "lines": 2000,
+          "peak_rss_bytes": 18305024
+        },
+        {
+          "seconds": 0.008960751,
+          "bytes": 331013,
+          "tokens": 79454,
+          "lines": 2000,
+          "peak_rss_bytes": 18522112
         }
       ]
     },
     "bert-base-uncased/diverse/encode_seq": {
       "samples": [
         {
-          "seconds": 0.114358697,
+          "seconds": 0.11488522299999998,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 16171008
+          "peak_rss_bytes": 16015360
         },
         {
-          "seconds": 0.114215076,
+          "seconds": 0.11494834300000001,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 16048128
+          "peak_rss_bytes": 15769600
         },
         {
-          "seconds": 0.113946203,
+          "seconds": 0.11507418400000001,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 15937536
+          "peak_rss_bytes": 15749120
         },
         {
-          "seconds": 0.114148764,
+          "seconds": 0.114861892,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 16166912
+          "peak_rss_bytes": 16011264
         },
         {
-          "seconds": 0.114853893,
+          "seconds": 0.114764991,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 16044032
+          "peak_rss_bytes": 15974400
         }
       ]
     },
     "bert-base-uncased/diverse/encode_batch": {
       "samples": [
         {
-          "seconds": 0.037680819,
+          "seconds": 0.03773525600000001,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24473600
+          "peak_rss_bytes": 24465408
         },
         {
-          "seconds": 0.037789689,
+          "seconds": 0.037591915,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24276992
+          "peak_rss_bytes": 24182784
         },
         {
-          "seconds": 0.037643288000000004,
+          "seconds": 0.039102807999999996,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24322048
+          "peak_rss_bytes": 25563136
         },
         {
-          "seconds": 0.037743059,
+          "seconds": 0.03936404,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24408064
+          "peak_rss_bytes": 25772032
         },
         {
-          "seconds": 0.037539636999999994,
+          "seconds": 0.037596525000000006,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24326144
+          "peak_rss_bytes": 24453120
         }
       ]
     },
     "bert-base-uncased/diverse/decode_seq": {
       "samples": [
         {
-          "seconds": 0.124844448,
+          "seconds": 0.12551848100000002,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 26202112
+          "peak_rss_bytes": 24444928
         },
         {
-          "seconds": 0.12507367700000002,
+          "seconds": 0.12542007,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24297472
+          "peak_rss_bytes": 24416256
         },
         {
-          "seconds": 0.12581840700000002,
+          "seconds": 0.126866792,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24539136
+          "peak_rss_bytes": 24408064
         },
         {
-          "seconds": 0.125510001,
+          "seconds": 0.125073319,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24326144
+          "peak_rss_bytes": 24252416
         },
         {
-          "seconds": 0.12476237600000002,
+          "seconds": 0.12458608500000001,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 25423872
+          "peak_rss_bytes": 25624576
         }
       ]
     },
     "bert-base-uncased/diverse/decode_batch": {
       "samples": [
         {
-          "seconds": 0.032407955,
+          "seconds": 0.035264964,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24248320
+          "peak_rss_bytes": 25522176
         },
         {
-          "seconds": 0.034020103999999995,
+          "seconds": 0.032350532999999994,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 25403392
+          "peak_rss_bytes": 24588288
         },
         {
-          "seconds": 0.03276817,
+          "seconds": 0.033766633,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 25436160
+          "peak_rss_bytes": 24076288
         },
         {
-          "seconds": 0.032914573999999995,
+          "seconds": 0.032339472,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 25411584
+          "peak_rss_bytes": 24465408
         },
         {
-          "seconds": 0.034226655,
+          "seconds": 0.034155516,
           "bytes": 660000,
           "tokens": 373784,
           "lines": 2000,
-          "peak_rss_bytes": 24387584
+          "peak_rss_bytes": 25718784
         }
       ]
     },
     "gpt2/load": {
       "samples": [
         {
-          "seconds": 0.026730415,
+          "seconds": 0.026590663,
           "vocab": 50257,
-          "peak_rss_bytes": 25440256
+          "peak_rss_bytes": 25223168
         },
         {
-          "seconds": 0.026692054,
+          "seconds": 0.027119197,
           "vocab": 50257,
-          "peak_rss_bytes": 25255936
+          "peak_rss_bytes": 25346048
         },
         {
-          "seconds": 0.027073867,
+          "seconds": 0.026690703,
           "vocab": 50257,
-          "peak_rss_bytes": 25542656
+          "peak_rss_bytes": 25190400
         },
         {
-          "seconds": 0.026836975,
+          "seconds": 0.028741111,
           "vocab": 50257,
-          "peak_rss_bytes": 25096192
+          "peak_rss_bytes": 25292800
         },
         {
-          "seconds": 0.026596813,
+          "seconds": 0.02743266,
           "vocab": 50257,
-          "peak_rss_bytes": 25337856
+          "peak_rss_bytes": 25276416
         }
       ]
     },
     "gpt2/repeated/encode_seq": {
       "samples": [
         {
-          "seconds": 0.034921982,
+          "seconds": 0.036566387000000006,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 25608192
+          "peak_rss_bytes": 25563136
         },
         {
-          "seconds": 0.034811669999999996,
+          "seconds": 0.036228623999999994,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 25669632
+          "peak_rss_bytes": 25497600
         },
         {
-          "seconds": 0.034928711999999994,
+          "seconds": 0.036461726,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 25800704
+          "peak_rss_bytes": 25657344
         },
         {
-          "seconds": 0.034583429,
+          "seconds": 0.036104033,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 25640960
+          "peak_rss_bytes": 25632768
         },
         {
-          "seconds": 0.034781311,
+          "seconds": 0.036290554,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 25669632
+          "peak_rss_bytes": 25509888
         }
       ]
     },
     "gpt2/repeated/encode_batch": {
       "samples": [
         {
-          "seconds": 0.013993963000000002,
+          "seconds": 0.013088389999999998,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28102656
+          "peak_rss_bytes": 27521024
         },
         {
-          "seconds": 0.013472488000000001,
+          "seconds": 0.013048809000000001,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28168192
+          "peak_rss_bytes": 27443200
         },
         {
-          "seconds": 0.013361957,
+          "seconds": 0.012913948,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28168192
+          "peak_rss_bytes": 27435008
         },
         {
-          "seconds": 0.013766250999999997,
+          "seconds": 0.013062919000000001,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28438528
+          "peak_rss_bytes": 27471872
         },
         {
-          "seconds": 0.013353007,
+          "seconds": 0.01305693,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28291072
+          "peak_rss_bytes": 27422720
         }
       ]
     },
     "gpt2/repeated/decode_seq": {
       "samples": [
         {
-          "seconds": 0.006642514,
+          "seconds": 0.0066040260000000016,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28192768
+          "peak_rss_bytes": 27357184
         },
         {
-          "seconds": 0.006657893,
+          "seconds": 0.006675517,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28499968
+          "peak_rss_bytes": 27283456
         },
         {
-          "seconds": 0.006674464,
+          "seconds": 0.006662686,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28110848
+          "peak_rss_bytes": 27705344
         },
         {
-          "seconds": 0.006677303999999999,
+          "seconds": 0.006597493999999999,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28291072
+          "peak_rss_bytes": 27430912
         },
         {
-          "seconds": 0.006637093,
+          "seconds": 0.006669115000000001,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28233728
+          "peak_rss_bytes": 27328512
         }
       ]
     },
     "gpt2/repeated/decode_batch": {
       "samples": [
         {
-          "seconds": 0.0018907090000000002,
+          "seconds": 0.0019200760000000002,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28114944
+          "peak_rss_bytes": 27312128
         },
         {
-          "seconds": 0.001962858,
+          "seconds": 0.0018516460000000002,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28094464
+          "peak_rss_bytes": 27504640
         },
         {
-          "seconds": 0.001926529,
+          "seconds": 0.002037378,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28114944
+          "peak_rss_bytes": 27578368
         },
         {
-          "seconds": 0.00199007,
+          "seconds": 0.0019284460000000001,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28266496
+          "peak_rss_bytes": 27303936
         },
         {
-          "seconds": 0.001931709,
+          "seconds": 0.001912956,
           "bytes": 331013,
           "tokens": 83587,
           "lines": 2000,
-          "peak_rss_bytes": 28352512
+          "peak_rss_bytes": 27365376
         }
       ]
     },
     "gpt2/diverse/encode_seq": {
       "samples": [
         {
-          "seconds": 0.07842210499999999,
+          "seconds": 0.079820219,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 26095616
+          "peak_rss_bytes": 25964544
         },
         {
-          "seconds": 0.079360785,
+          "seconds": 0.08000342099999999,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 26071040
+          "peak_rss_bytes": 26042368
         },
         {
-          "seconds": 0.079071392,
+          "seconds": 0.081002728,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 26021888
+          "peak_rss_bytes": 25968640
         },
         {
-          "seconds": 0.07942398499999999,
+          "seconds": 0.080538415,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 25886720
+          "peak_rss_bytes": 25894912
         },
         {
-          "seconds": 0.078820419,
+          "seconds": 0.080275753,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 26034176
+          "peak_rss_bytes": 25894912
         }
       ]
     },
     "gpt2/diverse/encode_batch": {
       "samples": [
         {
-          "seconds": 0.03263411,
+          "seconds": 0.029507277000000002,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35438592
+          "peak_rss_bytes": 34820096
         },
         {
-          "seconds": 0.029824453,
+          "seconds": 0.030416505,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35430400
+          "peak_rss_bytes": 34586624
         },
         {
-          "seconds": 0.029461870000000005,
+          "seconds": 0.031904696999999996,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35454976
+          "peak_rss_bytes": 35897344
         },
         {
-          "seconds": 0.030190037000000003,
+          "seconds": 0.029048203999999998,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35291136
+          "peak_rss_bytes": 34693120
         },
         {
-          "seconds": 0.029995276,
+          "seconds": 0.03112762,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35475456
+          "peak_rss_bytes": 35241984
         }
       ]
     },
     "gpt2/diverse/decode_seq": {
       "samples": [
         {
-          "seconds": 0.024038518000000002,
+          "seconds": 0.024361644,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35434496
+          "peak_rss_bytes": 34869248
         },
         {
-          "seconds": 0.024259863,
+          "seconds": 0.024372084000000002,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35381248
+          "peak_rss_bytes": 34508800
         },
         {
-          "seconds": 0.024441372000000003,
+          "seconds": 0.024256853000000002,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35471360
+          "peak_rss_bytes": 34738176
         },
         {
-          "seconds": 0.024341631,
+          "seconds": 0.024280554,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35323904
+          "peak_rss_bytes": 34811904
         },
         {
-          "seconds": 0.024107611,
+          "seconds": 0.024323444,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35454976
+          "peak_rss_bytes": 34672640
         }
       ]
     },
     "gpt2/diverse/decode_batch": {
       "samples": [
         {
-          "seconds": 0.006704543,
+          "seconds": 0.006493334,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35401728
+          "peak_rss_bytes": 34766848
         },
         {
-          "seconds": 0.006802133000000001,
+          "seconds": 0.006525365000000001,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35528704
+          "peak_rss_bytes": 35045376
         },
         {
-          "seconds": 0.006846416,
+          "seconds": 0.006538404999999999,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35438592
+          "peak_rss_bytes": 34811904
         },
         {
-          "seconds": 0.007089347000000001,
+          "seconds": 0.006541005,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35323904
+          "peak_rss_bytes": 34967552
         },
         {
-          "seconds": 0.006739363000000001,
+          "seconds": 0.00713511,
           "bytes": 660000,
           "tokens": 376544,
           "lines": 2000,
-          "peak_rss_bytes": 35483648
+          "peak_rss_bytes": 34525184
         }
       ]
     },
     "llama/load": {
       "samples": [
         {
-          "seconds": 0.028994105,
+          "seconds": 0.028170966,
           "vocab": 32000,
-          "peak_rss_bytes": 31240192
+          "peak_rss_bytes": 31154176
         },
         {
-          "seconds": 0.028504611,
+          "seconds": 0.02870542,
           "vocab": 32000,
-          "peak_rss_bytes": 30863360
+          "peak_rss_bytes": 31072256
         },
         {
-          "seconds": 0.027886395,
+          "seconds": 0.028024895,
           "vocab": 32000,
-          "peak_rss_bytes": 30941184
+          "peak_rss_bytes": 30957568
         },
         {
-          "seconds": 0.028138958,
+          "seconds": 0.028436898,
           "vocab": 32000,
-          "peak_rss_bytes": 31068160
+          "peak_rss_bytes": 31059968
         },
         {
-          "seconds": 0.028828463,
+          "seconds": 0.028953893,
           "vocab": 32000,
-          "peak_rss_bytes": 31035392
+          "peak_rss_bytes": 30806016
         }
       ]
     },
     "llama/repeated/encode_seq": {
       "samples": [
         {
-          "seconds": 0.036686129,
+          "seconds": 0.03688784900000001,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 31469568
+          "peak_rss_bytes": 31453184
         },
         {
-          "seconds": 0.03661050799999999,
+          "seconds": 0.036839649,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 31383552
+          "peak_rss_bytes": 31121408
         },
         {
-          "seconds": 0.036736829,
+          "seconds": 0.036935629,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 31363072
+          "peak_rss_bytes": 31297536
         },
         {
-          "seconds": 0.036606698,
+          "seconds": 0.036831698999999996,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 31211520
+          "peak_rss_bytes": 31322112
         },
         {
-          "seconds": 0.03672776,
+          "seconds": 0.03700854,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 31354880
+          "peak_rss_bytes": 31178752
         }
       ]
     },
     "llama/repeated/encode_batch": {
       "samples": [
         {
-          "seconds": 0.013070794,
+          "seconds": 0.013066539,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 35872768
+          "peak_rss_bytes": 35741696
         },
         {
-          "seconds": 0.013056894,
+          "seconds": 0.013117660000000001,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 36007936
+          "peak_rss_bytes": 35598336
         },
         {
-          "seconds": 0.013547058,
+          "seconds": 0.013459162,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 35807232
+          "peak_rss_bytes": 35586048
         },
         {
-          "seconds": 0.013565808999999998,
-          "bytes": 331013,
-          "tokens": 98327,
-          "lines": 2000,
-          "peak_rss_bytes": 35921920
-        },
-        {
-          "seconds": 0.012985914,
-          "bytes": 331013,
-          "tokens": 98327,
-          "lines": 2000,
-          "peak_rss_bytes": 35885056
-        }
-      ]
-    },
-    "llama/repeated/decode_seq": {
-      "samples": [
-        {
-          "seconds": 0.013087815000000001,
-          "bytes": 331013,
-          "tokens": 98327,
-          "lines": 2000,
-          "peak_rss_bytes": 35823616
-        },
-        {
-          "seconds": 0.013135333,
+          "seconds": 0.013568404000000003,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
           "peak_rss_bytes": 35700736
         },
         {
-          "seconds": 0.013268528,
+          "seconds": 0.012959359,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 35729408
+          "peak_rss_bytes": 35962880
+        }
+      ]
+    },
+    "llama/repeated/decode_seq": {
+      "samples": [
+        {
+          "seconds": 0.01310035,
+          "bytes": 331013,
+          "tokens": 98327,
+          "lines": 2000,
+          "peak_rss_bytes": 35602432
         },
         {
-          "seconds": 0.013212914,
+          "seconds": 0.01306325,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 35692544
+          "peak_rss_bytes": 35504128
         },
         {
-          "seconds": 0.013146805000000001,
+          "seconds": 0.013137268999999998,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 35758080
+          "peak_rss_bytes": 35770368
+        },
+        {
+          "seconds": 0.013049469999999999,
+          "bytes": 331013,
+          "tokens": 98327,
+          "lines": 2000,
+          "peak_rss_bytes": 35680256
+        },
+        {
+          "seconds": 0.01309145,
+          "bytes": 331013,
+          "tokens": 98327,
+          "lines": 2000,
+          "peak_rss_bytes": 35696640
         }
       ]
     },
     "llama/repeated/decode_batch": {
       "samples": [
         {
-          "seconds": 0.004336830999999999,
+          "seconds": 0.004401598,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 36454400
+          "peak_rss_bytes": 36405248
         },
         {
-          "seconds": 0.004078997,
+          "seconds": 0.004179684,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 36536320
+          "peak_rss_bytes": 36413440
         },
         {
-          "seconds": 0.004239291,
+          "seconds": 0.004298267,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 36499456
+          "peak_rss_bytes": 36261888
         },
         {
-          "seconds": 0.004131659,
+          "seconds": 0.004222205,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 36274176
+          "peak_rss_bytes": 36380672
         },
         {
-          "seconds": 0.0041788039999999995,
+          "seconds": 0.0042983760000000005,
           "bytes": 331013,
           "tokens": 98327,
           "lines": 2000,
-          "peak_rss_bytes": 36474880
+          "peak_rss_bytes": 36397056
         }
       ]
     },
     "llama/diverse/encode_seq": {
       "samples": [
         {
-          "seconds": 0.061641435999999994,
+          "seconds": 0.062246782,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 31772672
+          "peak_rss_bytes": 31760384
         },
         {
-          "seconds": 0.06186459799999999,
+          "seconds": 0.062003889,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 31784960
+          "peak_rss_bytes": 31555584
         },
         {
-          "seconds": 0.062068341,
+          "seconds": 0.063285011,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 31756288
+          "peak_rss_bytes": 31535104
         },
         {
-          "seconds": 0.06182198800000001,
+          "seconds": 0.062512784,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 31744000
+          "peak_rss_bytes": 31543296
         },
         {
-          "seconds": 0.06211215100000001,
+          "seconds": 0.062366441999999994,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 31588352
+          "peak_rss_bytes": 31715328
         }
       ]
     },
     "llama/diverse/encode_batch": {
       "samples": [
         {
-          "seconds": 0.024584774,
+          "seconds": 0.023904471000000004,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 36835328
+          "peak_rss_bytes": 35258368
         },
         {
-          "seconds": 0.023691766000000003,
+          "seconds": 0.024347563000000003,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35311616
+          "peak_rss_bytes": 35852288
         },
         {
-          "seconds": 0.023673155,
+          "seconds": 0.02375992,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35598336
+          "peak_rss_bytes": 35446784
         },
         {
-          "seconds": 0.024898636000000002,
+          "seconds": 0.023728858999999998,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 36388864
+          "peak_rss_bytes": 35356672
         },
         {
-          "seconds": 0.023812776,
+          "seconds": 0.02382557,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35434496
+          "peak_rss_bytes": 35336192
         }
       ]
     },
     "llama/diverse/decode_seq": {
       "samples": [
         {
-          "seconds": 0.039070452000000006,
+          "seconds": 0.039109547999999994,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35549184
+          "peak_rss_bytes": 35463168
         },
         {
-          "seconds": 0.039439354999999995,
+          "seconds": 0.039538042,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 36376576
+          "peak_rss_bytes": 35500032
         },
         {
-          "seconds": 0.039711447999999996,
+          "seconds": 0.039643372,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 36163584
+          "peak_rss_bytes": 35536896
         },
         {
-          "seconds": 0.039689958,
+          "seconds": 0.039928465,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35512320
+          "peak_rss_bytes": 36216832
         },
         {
-          "seconds": 0.039141063000000004,
+          "seconds": 0.03896853399999999,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35475456
+          "peak_rss_bytes": 36200448
         }
       ]
     },
     "llama/diverse/decode_batch": {
       "samples": [
         {
-          "seconds": 0.011789094,
+          "seconds": 0.01084481,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35676160
+          "peak_rss_bytes": 35807232
         },
         {
-          "seconds": 0.011054117,
+          "seconds": 0.011697288,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35418112
+          "peak_rss_bytes": 35258368
         },
         {
-          "seconds": 0.011071424,
+          "seconds": 0.011248435999999999,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 36188160
+          "peak_rss_bytes": 35393536
         },
         {
-          "seconds": 0.01069867,
+          "seconds": 0.010855082,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35229696
+          "peak_rss_bytes": 35422208
         },
         {
-          "seconds": 0.011186927,
+          "seconds": 0.011433406,
           "bytes": 660000,
           "tokens": 381209,
           "lines": 2000,
-          "peak_rss_bytes": 35774464
+          "peak_rss_bytes": 36347904
         }
       ]
     },
     "t5-small/load": {
       "samples": [
         {
-          "seconds": 0.014558828,
+          "seconds": 0.015009925,
           "vocab": 32100,
-          "peak_rss_bytes": 26923008
+          "peak_rss_bytes": 26836992
         },
         {
-          "seconds": 0.014672659,
+          "seconds": 0.014955006,
           "vocab": 32100,
-          "peak_rss_bytes": 26783744
+          "peak_rss_bytes": 26763264
         },
         {
-          "seconds": 0.014344076,
+          "seconds": 0.014255629,
           "vocab": 32100,
-          "peak_rss_bytes": 26861568
+          "peak_rss_bytes": 26869760
         },
         {
-          "seconds": 0.014311216,
+          "seconds": 0.01435954,
           "vocab": 32100,
-          "peak_rss_bytes": 26615808
+          "peak_rss_bytes": 26787840
         },
         {
-          "seconds": 0.014935522,
+          "seconds": 0.0142738,
           "vocab": 32100,
-          "peak_rss_bytes": 26861568
+          "peak_rss_bytes": 26775552
         }
       ]
     },
     "t5-small/repeated/encode_seq": {
       "samples": [
         {
-          "seconds": 0.035217485,
+          "seconds": 0.034862192,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 27123712
+          "peak_rss_bytes": 27156480
         },
         {
-          "seconds": 0.034990673,
+          "seconds": 0.035291065999999996,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 27000832
+          "peak_rss_bytes": 27082752
         },
         {
-          "seconds": 0.035108234,
+          "seconds": 0.035255085,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 27099136
+          "peak_rss_bytes": 27021312
         },
         {
-          "seconds": 0.035265585,
+          "seconds": 0.035127264000000005,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 27136000
+          "peak_rss_bytes": 27144192
         },
         {
-          "seconds": 0.035440647,
+          "seconds": 0.035266425,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 26927104
+          "peak_rss_bytes": 27090944
         }
       ]
     },
     "t5-small/repeated/encode_batch": {
       "samples": [
         {
-          "seconds": 0.014505438,
+          "seconds": 0.014005207,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 28987392
+          "peak_rss_bytes": 28729344
         },
         {
-          "seconds": 0.014208755,
-          "bytes": 331013,
-          "tokens": 86073,
-          "lines": 2000,
-          "peak_rss_bytes": 28876800
-        },
-        {
-          "seconds": 0.015068594,
-          "bytes": 331013,
-          "tokens": 86073,
-          "lines": 2000,
-          "peak_rss_bytes": 28880896
-        },
-        {
-          "seconds": 0.014318966000000002,
-          "bytes": 331013,
-          "tokens": 86073,
-          "lines": 2000,
-          "peak_rss_bytes": 29143040
-        },
-        {
-          "seconds": 0.014875292,
-          "bytes": 331013,
-          "tokens": 86073,
-          "lines": 2000,
-          "peak_rss_bytes": 29052928
-        }
-      ]
-    },
-    "t5-small/repeated/decode_seq": {
-      "samples": [
-        {
-          "seconds": 0.009198847000000001,
+          "seconds": 0.014676873,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
           "peak_rss_bytes": 29114368
         },
         {
-          "seconds": 0.009524371999999998,
+          "seconds": 0.014036617000000001,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 29122560
+          "peak_rss_bytes": 28815360
         },
         {
-          "seconds": 0.009187426,
+          "seconds": 0.014926654999999999,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 29130752
+          "peak_rss_bytes": 29114368
         },
         {
-          "seconds": 0.009255868,
+          "seconds": 0.014799334,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 29110272
+          "peak_rss_bytes": 28839936
+        }
+      ]
+    },
+    "t5-small/repeated/decode_seq": {
+      "samples": [
+        {
+          "seconds": 0.008983017999999999,
+          "bytes": 331013,
+          "tokens": 86073,
+          "lines": 2000,
+          "peak_rss_bytes": 28770304
         },
         {
-          "seconds": 0.009026306,
+          "seconds": 0.008986455,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 28774400
+          "peak_rss_bytes": 28827648
+        },
+        {
+          "seconds": 0.008827816,
+          "bytes": 331013,
+          "tokens": 86073,
+          "lines": 2000,
+          "peak_rss_bytes": 29044736
+        },
+        {
+          "seconds": 0.009176637000000001,
+          "bytes": 331013,
+          "tokens": 86073,
+          "lines": 2000,
+          "peak_rss_bytes": 28663808
+        },
+        {
+          "seconds": 0.009151859,
+          "bytes": 331013,
+          "tokens": 86073,
+          "lines": 2000,
+          "peak_rss_bytes": 29138944
         }
       ]
     },
     "t5-small/repeated/decode_batch": {
       "samples": [
         {
-          "seconds": 0.002614404,
+          "seconds": 0.0026553819999999995,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 29016064
+          "peak_rss_bytes": 28872704
         },
         {
-          "seconds": 0.002827116,
+          "seconds": 0.0026377009999999997,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 28975104
+          "peak_rss_bytes": 29503488
         },
         {
-          "seconds": 0.0026750959999999996,
+          "seconds": 0.002517793,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 28966912
+          "peak_rss_bytes": 28712960
         },
         {
-          "seconds": 0.0027816159999999998,
+          "seconds": 0.0026960120000000002,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 29028352
+          "peak_rss_bytes": 29179904
         },
         {
-          "seconds": 0.002773076,
+          "seconds": 0.0025145600000000003,
           "bytes": 331013,
           "tokens": 86073,
           "lines": 2000,
-          "peak_rss_bytes": 28884992
+          "peak_rss_bytes": 28729344
         }
       ]
     },
     "t5-small/diverse/encode_seq": {
       "samples": [
         {
-          "seconds": 0.089492501,
+          "seconds": 0.08947853,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 27291648
+          "peak_rss_bytes": 27459584
         },
         {
-          "seconds": 0.089250918,
+          "seconds": 0.08866517299999999,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 27455488
+          "peak_rss_bytes": 27099136
         },
         {
-          "seconds": 0.088770554,
+          "seconds": 0.088859104,
+          "bytes": 660000,
+          "tokens": 533034,
+          "lines": 2000,
+          "peak_rss_bytes": 27324416
+        },
+        {
+          "seconds": 0.088902705,
+          "bytes": 660000,
+          "tokens": 533034,
+          "lines": 2000,
+          "peak_rss_bytes": 27365376
+        },
+        {
+          "seconds": 0.089917613,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
           "peak_rss_bytes": 27422720
-        },
-        {
-          "seconds": 0.08934230000000001,
-          "bytes": 660000,
-          "tokens": 533034,
-          "lines": 2000,
-          "peak_rss_bytes": 27414528
-        },
-        {
-          "seconds": 0.088759034,
-          "bytes": 660000,
-          "tokens": 533034,
-          "lines": 2000,
-          "peak_rss_bytes": 27049984
         }
       ]
     },
     "t5-small/diverse/encode_batch": {
       "samples": [
         {
-          "seconds": 0.03690231100000001,
+          "seconds": 0.03532844500000001,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45731840
+          "peak_rss_bytes": 45469696
         },
         {
-          "seconds": 0.036257915,
+          "seconds": 0.036437315,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45563904
+          "peak_rss_bytes": 46870528
         },
         {
-          "seconds": 0.035258566000000005,
+          "seconds": 0.037480864,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45600768
+          "peak_rss_bytes": 47013888
         },
         {
-          "seconds": 0.035851701,
+          "seconds": 0.035959852,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45559808
+          "peak_rss_bytes": 45379584
         },
         {
-          "seconds": 0.037292724,
+          "seconds": 0.035454287,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 46825472
+          "peak_rss_bytes": 45182976
         }
       ]
     },
     "t5-small/diverse/decode_seq": {
       "samples": [
         {
-          "seconds": 0.046188509999999995,
+          "seconds": 0.044598515,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45576192
+          "peak_rss_bytes": 46800896
         },
         {
-          "seconds": 0.045468455,
+          "seconds": 0.046652891,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45416448
+          "peak_rss_bytes": 45813760
         },
         {
-          "seconds": 0.047237669999999995,
+          "seconds": 0.045744774,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45686784
+          "peak_rss_bytes": 47099904
         },
         {
-          "seconds": 0.047616113,
+          "seconds": 0.04786585,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45576192
+          "peak_rss_bytes": 45887488
         },
         {
-          "seconds": 0.047150566000000005,
+          "seconds": 0.046402668,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45461504
+          "peak_rss_bytes": 45477888
         }
       ]
     },
     "t5-small/diverse/decode_batch": {
       "samples": [
         {
-          "seconds": 0.012742822,
+          "seconds": 0.012429884,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45555712
+          "peak_rss_bytes": 45490176
         },
         {
-          "seconds": 0.013423576999999997,
+          "seconds": 0.012691046000000001,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 46571520
+          "peak_rss_bytes": 45981696
         },
         {
-          "seconds": 0.012186216000000001,
+          "seconds": 0.013116919999999999,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45625344
+          "peak_rss_bytes": 45481984
         },
         {
-          "seconds": 0.013158692,
+          "seconds": 0.01194874,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45862912
+          "peak_rss_bytes": 45608960
         },
         {
-          "seconds": 0.012103735,
+          "seconds": 0.012057502,
           "bytes": 660000,
           "tokens": 533034,
           "lines": 2000,
-          "peak_rss_bytes": 45604864
+          "peak_rss_bytes": 45441024
         }
       ]
     },
     "bpe/train": {
       "samples": [
         {
-          "seconds": 0.11665738,
+          "seconds": 0.117153792,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 81760256
+          "peak_rss_bytes": 79216640
         },
         {
-          "seconds": 0.117231055,
+          "seconds": 0.116292595,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 80216064
+          "peak_rss_bytes": 79507456
         },
         {
-          "seconds": 0.116094544,
+          "seconds": 0.11815412,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 80089088
+          "peak_rss_bytes": 80670720
         },
         {
-          "seconds": 0.116383917,
+          "seconds": 0.117290082,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 79626240
+          "peak_rss_bytes": 79192064
         },
         {
-          "seconds": 0.1125098,
+          "seconds": 0.115895111,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 80248832
+          "peak_rss_bytes": 79073280
         }
       ]
     },
     "wordpiece/train": {
       "samples": [
         {
-          "seconds": 0.128914486,
+          "seconds": 0.125890534,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 76533760
+          "peak_rss_bytes": 75382784
         },
         {
-          "seconds": 0.12402538,
+          "seconds": 0.123871538,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 75673600
+          "peak_rss_bytes": 75227136
         },
         {
-          "seconds": 0.125953877,
+          "seconds": 0.125933365,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 75755520
+          "peak_rss_bytes": 75124736
         },
         {
-          "seconds": 0.120870729,
+          "seconds": 0.125920825,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 75345920
+          "peak_rss_bytes": 75198464
         },
         {
-          "seconds": 0.126298421,
+          "seconds": 0.124651184,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 76210176
+          "peak_rss_bytes": 75563008
         }
       ]
     },
     "unigram/train": {
       "samples": [
         {
-          "seconds": 1.32508369,
+          "seconds": 1.324998441,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 266522624
+          "peak_rss_bytes": 266199040
         },
         {
-          "seconds": 1.324801287,
+          "seconds": 1.3270290980000001,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 266424320
+          "peak_rss_bytes": 266485760
         },
         {
-          "seconds": 1.337129865,
+          "seconds": 1.3282065969999999,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 266133504
+          "peak_rss_bytes": 266457088
         },
         {
-          "seconds": 1.324533425,
+          "seconds": 1.328987304,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 266440704
+          "peak_rss_bytes": 266027008
         },
         {
-          "seconds": 1.3280456680000001,
+          "seconds": 1.3288520830000001,
           "bytes": 660000,
           "vocab": 4000,
-          "peak_rss_bytes": 266481664
+          "peak_rss_bytes": 266211328
         }
       ]
     }
